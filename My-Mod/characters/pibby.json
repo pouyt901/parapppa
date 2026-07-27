@@ -1,0 +1,80 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				145,
+				263
+			],
+			"anim": "idle",
+			"fps": 10,
+			"name": "pibby idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				134,
+				273
+			],
+			"anim": "singLEFT",
+			"fps": 12,
+			"name": "pibby left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				127,
+				273
+			],
+			"anim": "singDOWN",
+			"fps": 12,
+			"name": "pibby down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				108,
+				290
+			],
+			"anim": "singUP",
+			"fps": 12,
+			"name": "pibby up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				133,
+				293
+			],
+			"anim": "singRIGHT",
+			"fps": 12,
+			"name": "pibby right",
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/pibby",
+	"position": [
+		35,
+		382
+	],
+	"healthicon": "pibby",
+	"flip_x": true,
+	"healthbar_colors": [
+		49,
+		176,
+		209
+	],
+	"camera_position": [
+		-30,
+		-192
+	],
+	"sing_duration": 4,
+	"scale": 1.34,
+	"_editor_isPlayer": true
+}
